@@ -2,6 +2,8 @@
 
 A left-sidebar table of contents for [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) — not a floating panel. The editor genuinely shrinks to make room for the outline.
 
+![MarkEdit TOC sidebar in side-by-side preview mode](./screenshot.png)
+
 - Live outline of all headings (ATX `#` and Setext `===` / `---`)
 - Click to jump
 - Collapse/expand tree
